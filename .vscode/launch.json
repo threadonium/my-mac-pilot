@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:my-mac-pilot}",
+            "name": "Debug MyMacPilot",
+            "target": "MyMacPilot",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug MyMacPilot"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:my-mac-pilot}",
+            "name": "Release MyMacPilot",
+            "target": "MyMacPilot",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release MyMacPilot"
+        }
+    ]
+}
